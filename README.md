@@ -33,4 +33,4 @@ To get started with the bot, download the latest stable version and review the c
 2. Configure your API keys, trading pairs, and risk parameters in the configuration file.
 3. Use the provided 7-day trial key (`7HGA3-B27KL-5A6B5M`) to activate the software upon first launch.
 4. Run the bot in testnet mode before deploying capital to live perp DEX markets.
-                                
+                                 
